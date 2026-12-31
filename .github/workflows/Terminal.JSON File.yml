@@ -1,0 +1,70 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "actions": [],
+    "defaultProfile": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+    "keybindings": [],
+    "newTabMenu":
+    [
+        {
+            "type": "remainingProfiles"
+        }
+    ],
+    "profiles":
+    {
+        "defaults":
+        {
+            "colorScheme": "Monochrome Lambda",
+            "cursorShape": "filledBox",
+            "font":
+            {
+                "face": "Iosevka",
+                "size": 11
+            },
+            "opacity": 85,
+            "padding": "8, 8, 8, 8",
+            "useAcrylic": false
+        },
+        "list":
+        [
+            {
+                "commandline": "powershell.exe -NoLogo",
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": false,
+                "name": "Windows PowerShell"
+            },
+            {
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "Command Prompt"
+            }
+        ]
+    },
+    "schemes":
+    [
+        {
+            "background": "#0E0F12",
+            "black": "#0E0F12",
+            "blue": "#8EA8C3",
+            "brightBlack": "#555A62",
+            "brightBlue": "#A1BBD6",
+            "brightCyan": "#A3CDD3",
+            "brightGreen": "#A3CCB6",
+            "brightPurple": "#C9ADDB",
+            "brightRed": "#E89B93",
+            "brightWhite": "#F2F4F7",
+            "brightYellow": "#E8D393",
+            "cursorColor": "#C8CDD5",
+            "cyan": "#8FBAC0",
+            "foreground": "#D4D7DC",
+            "green": "#8FB8A2",
+            "name": "Monochrome Lambda",
+            "purple": "#B89AC9",
+            "red": "#D98A82",
+            "selectionBackground": "#2A2E35",
+            "white": "#D4D7DC",
+            "yellow": "#D9C382"
+        }
+    ],
+    "themes": []
+}
