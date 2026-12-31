@@ -1,0 +1,4 @@
+WINDOWS CONFIG
+_______________
+
+TERMINAL SETUP
